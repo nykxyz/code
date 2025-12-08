@@ -3,7 +3,6 @@ build/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 *.o
 *.obj
 *.so
@@ -13,6 +12,11 @@ Makefile
 *.log
 *.d
 *.dSYM/
+# Custom Makefile build directories
+bin/
+obj/
+pre_debug/
+pre_release/
 # VSCode
 .vscode/
 # User/OS files

@@ -26,10 +26,10 @@ if(NOT SKIP_DEMO)
 endif()
 
 # DCE Receivers
-add_executable(dce_l1_receiver ds/dce_l1_receiver.cpp)
+add_executable(dce_l1_receiver ds/dcel1_main.cpp)
 target_include_directories(dce_l1_receiver PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/ds)
 target_link_libraries(dce_l1_receiver PRIVATE Threads::Threads)
 
-add_executable(dce_l2_receiver ds/dce_l2_receiver.cpp)
+add_executable(dce_l2_receiver ds/dcel2_main.cpp)
 target_include_directories(dce_l2_receiver PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/ds)
 target_link_libraries(dce_l2_receiver PRIVATE Threads::Threads)

@@ -299,8 +299,8 @@ template <typename K, typename V>
 class HashTable {
 private:
     std::vector<std::list<std::pair<K, V>>> table;
-    size_t size;
     size_t capacity;
+    size_t size;
     
     size_t hash(const K& key) const {
         return std::hash<K>{}(key) % capacity;

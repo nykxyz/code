@@ -1,0 +1,21 @@
+# DCE Contract Mapping
+# Format: one contract per line
+
+i2501
+i2502
+i2503
+i2505
+m2501
+m2502
+m2503
+m2505
+c2501
+c2502
+c2503
+c2505
+p2501
+p2502
+y2501
+y2502
+a2501
+a2502
